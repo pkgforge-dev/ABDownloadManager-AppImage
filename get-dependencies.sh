@@ -42,4 +42,6 @@ cp -r "$APP"/bin/. ./AppDir/bin/
 cp -r "$APP"/lib/. ./AppDir/lib/
 ln -s ../lib ./AppDir/bin/lib
 
-cp "$APP"/lib/ABDownloadManager.png ./AppDir/ABDownloadManager.png
+# Use the upstream SVG icon so the fixed 128 KiB metadata sidecar fits.
+cp -v ./ab-download-manager/assets/logo/app_logo_with_background.svg ./AppDir/ABDownloadManager.svg
+cp -v ./ab-download-manager/assets/logo/app_logo_with_background.svg ./AppDir/.DirIcon
